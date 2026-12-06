@@ -1,6 +1,6 @@
 <?php
 
-$verify_token = "ATI_KARNIATI_token";
+$verify_token = "ati_karniati_token";
 
 // ================== VERIFIKASI WEBHOOK ==================
 if ($_SERVER['REQUEST_METHOD'] === 'GET') {
